@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="description" content="Design Catalog — 01: styles, specifics, and motion references." />
+    <script>
+      (function () {
+        var key = "design-catalog-01-theme";
+        var stored = null;
+        try { stored = localStorage.getItem(key); } catch (e) {}
+        var dark = stored === "dark" || (stored !== "light" && window.matchMedia("(prefers-color-scheme: dark)").matches);
+        var root = document.documentElement;
+        var bg = dark ? "#12100E" : "#F6F3EC";
+        root.dataset.theme = dark ? "dark" : "light";
+        root.style.colorScheme = dark ? "dark" : "light";
+        root.style.background = bg;
+        root.style.setProperty("--bg-base", bg);
+        root.style.setProperty("--bg-subtle", dark ? "#1C1916" : "#EBE6DC");
+        root.style.setProperty("--bg-elevated", dark ? "#1A1714" : "#FBF8F2");
+        root.style.setProperty("--text-primary", dark ? "#EBE4D8" : "#1C1917");
+        root.style.setProperty("--text-secondary", dark ? "#9C948A" : "#6F6860");
+        root.style.setProperty("--border-default", dark ? "#2C2824" : "#D5CFC4");
+        root.style.setProperty("--border-subtle", dark ? "#24201C" : "#E4DED3");
+      })();
+    </script>
+    <title>Design Catalog — 01</title>
+    <script type="module" crossorigin src="./assets/index-BQ3IgUNk.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DHp66gED.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
